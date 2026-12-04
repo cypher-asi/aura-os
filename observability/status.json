@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "AURA Observability",
   "description": "Feature health backed by AURA-owned live eval probes.",
-  "generatedAt": "2026-12-04T01:04:45.650Z",
+  "generatedAt": "2026-12-04T12:25:39.714Z",
   "environment": "production",
   "source": "github-actions",
   "overall": "major_outage",
@@ -38,12 +38,12 @@
       "description": "AURA OS API reachability, authenticated session reads, and runtime environment metadata.",
       "publicSummary": "Core API routes and environment metadata are responding.",
       "status": "operational",
-      "lastCheckedAt": "2026-12-04T01:04:21.141Z",
+      "lastCheckedAt": "2026-12-04T12:25:10.114Z",
       "checksPassed": 3,
       "checksTotal": 3,
       "checksFailed": 0,
       "checksUnknown": 0,
-      "latencyP95Ms": 358,
+      "latencyP95Ms": 205,
       "message": "All required checks are passing.",
       "checks": [
         {
@@ -56,11 +56,11 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:20.268Z",
-          "latencyMs": 358,
+          "checkedAt": "2026-12-04T12:25:09.339Z",
+          "latencyMs": 101,
           "evidence": {
             "status": "ok",
-            "timestamp": "2026-12-04T01:04:20.259735723+00:00"
+            "timestamp": "2026-12-04T12:25:09.303613764+00:00"
           }
         },
         {
@@ -73,8 +73,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:20.342Z",
-          "latencyMs": 74,
+          "checkedAt": "2026-12-04T12:25:09.544Z",
+          "latencyMs": 205,
           "evidence": {
             "userPresent": true,
             "keys": [
@@ -105,8 +105,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:21.141Z",
-          "latencyMs": 198,
+          "checkedAt": "2026-12-04T12:25:10.114Z",
+          "latencyMs": 121,
           "evidence": {
             "keys": [
               "os",
@@ -127,12 +127,12 @@
       "description": "Session validation, current user profile sync, and organization membership lookup.",
       "publicSummary": "Signed-in users can validate identity and resolve their organizations.",
       "status": "operational",
-      "lastCheckedAt": "2026-12-04T01:04:21.457Z",
+      "lastCheckedAt": "2026-12-04T12:25:10.458Z",
       "checksPassed": 3,
       "checksTotal": 3,
       "checksFailed": 0,
       "checksUnknown": 0,
-      "latencyP95Ms": 601,
+      "latencyP95Ms": 449,
       "message": "All required checks are passing.",
       "checks": [
         {
@@ -145,8 +145,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:20.943Z",
-          "latencyMs": 601,
+          "checkedAt": "2026-12-04T12:25:09.993Z",
+          "latencyMs": 449,
           "evidence": {
             "userIdPresent": true
           }
@@ -161,8 +161,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:21.314Z",
-          "latencyMs": 174,
+          "checkedAt": "2026-12-04T12:25:10.303Z",
+          "latencyMs": 189,
           "evidence": {
             "orgId": "88b25bd0-9d92-401b-b9aa-0e86adcbd9df",
             "orgCount": 1
@@ -178,8 +178,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:21.457Z",
-          "latencyMs": 142,
+          "checkedAt": "2026-12-04T12:25:10.458Z",
+          "latencyMs": 155,
           "evidence": {
             "userIdPresent": true,
             "keys": [
@@ -206,12 +206,12 @@
       "description": "Anonymous guest setup, public chat streaming, and public content APIs.",
       "publicSummary": "Logged-out visitors can access public chat and public content APIs.",
       "status": "degraded",
-      "lastCheckedAt": "2026-12-04T01:04:41.521Z",
+      "lastCheckedAt": "2026-12-04T12:25:34.213Z",
       "checksPassed": 6,
       "checksTotal": 7,
       "checksFailed": 1,
       "checksUnknown": 0,
-      "latencyP95Ms": 350,
+      "latencyP95Ms": 565,
       "message": "POST /api/public/chat/stream failed with 502: {\"error\":\"public demo agent failed to start a session\",\"code\":\"bad_gateway\",\"details\":null}",
       "checks": [
         {
@@ -224,8 +224,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:40.603Z",
-          "latencyMs": 26,
+          "checkedAt": "2026-12-04T12:25:32.652Z",
+          "latencyMs": 85,
           "evidence": {
             "tokenPresent": true,
             "turnCount": 0,
@@ -242,13 +242,13 @@
           "status": "fail",
           "featureStatus": "degraded",
           "message": "POST /api/public/chat/stream failed with 502: {\"error\":\"public demo agent failed to start a session\",\"code\":\"bad_gateway\",\"details\":null}",
-          "checkedAt": "2026-12-04T01:04:40.953Z",
-          "latencyMs": 350,
+          "checkedAt": "2026-12-04T12:25:33.178Z",
+          "latencyMs": 526,
           "evidence": {},
           "investigation": {
             "schemaVersion": 1,
             "kind": "llm-investigation",
-            "id": "public-experience:production-api:public-chat-stream:d2f461a22167",
+            "id": "public-experience:production-api:public-chat-stream:fb44cb659473",
             "featureId": "public-experience",
             "featureLabel": "Public Chat and APIs",
             "checkId": "public-chat-stream",
@@ -257,7 +257,7 @@
             "status": "failed",
             "checkStatus": "fail",
             "featureStatus": "degraded",
-            "generatedAt": "2026-12-04T01:04:42.652Z",
+            "generatedAt": "2026-12-04T12:25:36.246Z",
             "environment": "production",
             "source": "github-actions",
             "provider": "anthropic",
@@ -277,10 +277,10 @@
             "followUpEvals": [],
             "evidenceDigest": {
               "message": "POST /api/public/chat/stream failed with 502: {\"error\":\"public demo agent failed to start a session\",\"code\":\"bad_gateway\",\"details\":null}",
-              "latencyMs": 350,
+              "latencyMs": 526,
               "evidence": {}
             },
-            "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chfnazpz6YddJfhcTbi47\"}"
+            "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChggWWKg3PDD4MML2aWdh\"}"
           }
         },
         {
@@ -293,8 +293,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:41.060Z",
-          "latencyMs": 107,
+          "checkedAt": "2026-12-04T12:25:33.335Z",
+          "latencyMs": 157,
           "evidence": {
             "count": 100
           }
@@ -309,10 +309,10 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:41.128Z",
-          "latencyMs": 68,
+          "checkedAt": "2026-12-04T12:25:33.458Z",
+          "latencyMs": 123,
           "evidence": {
-            "count": 8
+            "count": 7
           }
         },
         {
@@ -325,10 +325,10 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:41.470Z",
-          "latencyMs": 342,
+          "checkedAt": "2026-12-04T12:25:34.023Z",
+          "latencyMs": 565,
           "evidence": {
-            "blogCount": 8,
+            "blogCount": 7,
             "blogDetailChecked": true,
             "blogSlugPresent": true,
             "blogDetailIdPresent": true,
@@ -353,8 +353,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:41.495Z",
-          "latencyMs": 25,
+          "checkedAt": "2026-12-04T12:25:34.119Z",
+          "latencyMs": 96,
           "evidence": {
             "object": "list",
             "modelCount": 1
@@ -370,8 +370,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:41.521Z",
-          "latencyMs": 26,
+          "checkedAt": "2026-12-04T12:25:34.213Z",
+          "latencyMs": 94,
           "evidence": {
             "status": 402,
             "payToPresent": true,
@@ -788,12 +788,12 @@
       "description": "Swarm-backed remote agent creation, VM readiness, lifecycle state, and chat readiness.",
       "publicSummary": "Remote agents can be provisioned and reached through their runtime.",
       "status": "major_outage",
-      "lastCheckedAt": "2026-12-04T01:04:40.577Z",
+      "lastCheckedAt": "2026-12-04T12:25:32.567Z",
       "checksPassed": 0,
       "checksTotal": 3,
       "checksFailed": 3,
       "checksUnknown": 0,
-      "latencyP95Ms": 1162,
+      "latencyP95Ms": 920,
       "message": "POST /api/agents failed with 502: {\"error\":\"swarm gateway unreachable during agent provisioning: error sending request for url (http://ab6d2375031e74ce1976fdf62ea951a4-e757483aaffba396.elb.us-east-2.amazonaws.com/v1/agents)\",\"code\":\"bad_gateway\",\"details\":null}",
       "checks": [
         {
@@ -806,13 +806,13 @@
           "status": "fail",
           "featureStatus": "partial_outage",
           "message": "POST /api/agents failed with 502: {\"error\":\"swarm gateway unreachable during agent provisioning: error sending request for url (http://ab6d2375031e74ce1976fdf62ea951a4-e757483aaffba396.elb.us-east-2.amazonaws.com/v1/agents)\",\"code\":\"bad_gateway\",\"details\":null}",
-          "checkedAt": "2026-12-04T01:04:38.396Z",
-          "latencyMs": 1135,
+          "checkedAt": "2026-12-04T12:25:31.029Z",
+          "latencyMs": 853,
           "evidence": {},
           "investigation": {
             "schemaVersion": 1,
             "kind": "llm-investigation",
-            "id": "remote-agents:production-api:remote-agent-create:53410ffa049b",
+            "id": "remote-agents:production-api:remote-agent-create:c394c4863332",
             "featureId": "remote-agents",
             "featureLabel": "Remote Agents",
             "checkId": "remote-agent-create",
@@ -821,7 +821,7 @@
             "status": "failed",
             "checkStatus": "fail",
             "featureStatus": "partial_outage",
-            "generatedAt": "2026-12-04T01:04:42.652Z",
+            "generatedAt": "2026-12-04T12:25:36.246Z",
             "environment": "production",
             "source": "github-actions",
             "provider": "anthropic",
@@ -841,10 +841,10 @@
             "followUpEvals": [],
             "evidenceDigest": {
               "message": "POST /api/agents failed with 502: {\"error\":\"swarm gateway unreachable during agent provisioning: error sending request for url (http://[REDACTED].elb.us-east-2.amazonaws.com/v1/agents)\",\"code\":\"bad_gateway\",\"details\":null}",
-              "latencyMs": 1135,
+              "latencyMs": 853,
               "evidence": {}
             },
-            "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chfnax2JS9WmarYRugBvV\"}"
+            "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChggWSpqE3pPH2yRMAZLx\"}"
           }
         },
         {
@@ -857,13 +857,13 @@
           "status": "fail",
           "featureStatus": "partial_outage",
           "message": "POST /api/agents failed with 502: {\"error\":\"swarm gateway unreachable during agent provisioning: error sending request for url (http://ab6d2375031e74ce1976fdf62ea951a4-e757483aaffba396.elb.us-east-2.amazonaws.com/v1/agents)\",\"code\":\"bad_gateway\",\"details\":null}",
-          "checkedAt": "2026-12-04T01:04:39.558Z",
-          "latencyMs": 1162,
+          "checkedAt": "2026-12-04T12:25:31.647Z",
+          "latencyMs": 618,
           "evidence": {},
           "investigation": {
             "schemaVersion": 1,
             "kind": "llm-investigation",
-            "id": "remote-agents:production-api:remote-agent-state:5b7b5135c2d4",
+            "id": "remote-agents:production-api:remote-agent-state:11bb293a1db1",
             "featureId": "remote-agents",
             "featureLabel": "Remote Agents",
             "checkId": "remote-agent-state",
@@ -872,7 +872,7 @@
             "status": "failed",
             "checkStatus": "fail",
             "featureStatus": "partial_outage",
-            "generatedAt": "2026-12-04T01:04:42.652Z",
+            "generatedAt": "2026-12-04T12:25:36.246Z",
             "environment": "production",
             "source": "github-actions",
             "provider": "anthropic",
@@ -892,10 +892,10 @@
             "followUpEvals": [],
             "evidenceDigest": {
               "message": "POST /api/agents failed with 502: {\"error\":\"swarm gateway unreachable during agent provisioning: error sending request for url (http://[REDACTED].elb.us-east-2.amazonaws.com/v1/agents)\",\"code\":\"bad_gateway\",\"details\":null}",
-              "latencyMs": 1162,
+              "latencyMs": 618,
               "evidence": {}
             },
-            "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chfnay1LT9udNvSvinWEe\"}"
+            "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChggWTuKa4f7sFyHY6WAn\"}"
           }
         },
         {
@@ -908,13 +908,13 @@
           "status": "fail",
           "featureStatus": "degraded",
           "message": "POST /api/agents failed with 502: {\"error\":\"swarm gateway unreachable during agent provisioning: error sending request for url (http://ab6d2375031e74ce1976fdf62ea951a4-e757483aaffba396.elb.us-east-2.amazonaws.com/v1/agents)\",\"code\":\"bad_gateway\",\"details\":null}",
-          "checkedAt": "2026-12-04T01:04:40.577Z",
-          "latencyMs": 1019,
+          "checkedAt": "2026-12-04T12:25:32.567Z",
+          "latencyMs": 920,
           "evidence": {},
           "investigation": {
             "schemaVersion": 1,
             "kind": "llm-investigation",
-            "id": "remote-agents:production-api:remote-agent-runtime:f0db985a269c",
+            "id": "remote-agents:production-api:remote-agent-runtime:090e2766119d",
             "featureId": "remote-agents",
             "featureLabel": "Remote Agents",
             "checkId": "remote-agent-runtime",
@@ -923,7 +923,7 @@
             "status": "failed",
             "checkStatus": "fail",
             "featureStatus": "degraded",
-            "generatedAt": "2026-12-04T01:04:42.652Z",
+            "generatedAt": "2026-12-04T12:25:36.246Z",
             "environment": "production",
             "source": "github-actions",
             "provider": "anthropic",
@@ -943,10 +943,10 @@
             "followUpEvals": [],
             "evidenceDigest": {
               "message": "POST /api/agents failed with 502: {\"error\":\"swarm gateway unreachable during agent provisioning: error sending request for url (http://[REDACTED].elb.us-east-2.amazonaws.com/v1/agents)\",\"code\":\"bad_gateway\",\"details\":null}",
-              "latencyMs": 1019,
+              "latencyMs": 920,
               "evidence": {}
             },
-            "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChfnaywPtg6nDfWd4dL7v\"}"
+            "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChggWVNsMMhypxGYZsikZ\"}"
           }
         }
       ]
@@ -959,12 +959,12 @@
       "description": "Project creation, spec persistence, task persistence, project stats, and dev-loop status reads.",
       "publicSummary": "Project workspaces can persist specs and tasks and report automation status.",
       "status": "operational",
-      "lastCheckedAt": "2026-12-04T01:04:27.583Z",
+      "lastCheckedAt": "2026-12-04T12:25:18.721Z",
       "checksPassed": 4,
       "checksTotal": 4,
       "checksFailed": 0,
       "checksUnknown": 0,
-      "latencyP95Ms": 2041,
+      "latencyP95Ms": 2854,
       "message": "All required checks are passing.",
       "checks": [
         {
@@ -977,13 +977,13 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:25.211Z",
-          "latencyMs": 2041,
+          "checkedAt": "2026-12-04T12:25:15.609Z",
+          "latencyMs": 2854,
           "evidence": {
             "orgId": "88b25bd0-9d92-401b-b9aa-0e86adcbd9df",
-            "projectId": "f1096f36-ea07-42c2-b782-12d8b707dd36",
+            "projectId": "76463b7a-7aeb-42b4-a934-38b5546c8e78",
             "listed": true,
-            "projectName": "AURA Status Project 1796346263278"
+            "projectName": "AURA Status Project 1796387113026"
           }
         },
         {
@@ -996,13 +996,13 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:26.408Z",
-          "latencyMs": 1197,
+          "checkedAt": "2026-12-04T12:25:17.286Z",
+          "latencyMs": 1677,
           "evidence": {
             "orgId": "88b25bd0-9d92-401b-b9aa-0e86adcbd9df",
-            "projectId": "1230f33d-3656-4bfa-b93c-1fb61c49e572",
-            "specId": "9a504b9c-0f1f-48e8-aba1-f0a5f1b7c3c8",
-            "taskId": "2fd94306-d987-4d74-b1d1-91a4772ed30a",
+            "projectId": "21c364eb-d2d7-4f14-b1ed-16e3966ec4e4",
+            "specId": "b1217ef0-8512-48b1-84d5-50c839b0bd42",
+            "taskId": "51c944bf-d8fc-45b5-b450-8a22bc47aeb6",
             "specHashPresent": true,
             "taskCount": 1
           }
@@ -1017,10 +1017,10 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:27.136Z",
-          "latencyMs": 728,
+          "checkedAt": "2026-12-04T12:25:18.079Z",
+          "latencyMs": 793,
           "evidence": {
-            "projectId": "edb77a1e-625c-455c-a09d-66b4296ef35e",
+            "projectId": "235a55dc-a364-477b-a6c9-2fa343d33b55",
             "keys": [
               "total_tasks",
               "pending_tasks",
@@ -1052,10 +1052,10 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:27.583Z",
-          "latencyMs": 447,
+          "checkedAt": "2026-12-04T12:25:18.721Z",
+          "latencyMs": 642,
           "evidence": {
-            "projectId": "d133c755-c1c4-440d-ad65-5fab6bf40775",
+            "projectId": "274b08a8-533a-4196-8006-d5964f9c59d9",
             "status": null,
             "keys": [
               "running",
@@ -1077,12 +1077,12 @@
       "description": "Storage-backed note folder, note, transition, comment, and project tree roundtrips.",
       "publicSummary": "Project notes can be created, updated, commented on, and listed.",
       "status": "operational",
-      "lastCheckedAt": "2026-12-04T01:04:29.073Z",
+      "lastCheckedAt": "2026-12-04T12:25:20.926Z",
       "checksPassed": 1,
       "checksTotal": 1,
       "checksFailed": 0,
       "checksUnknown": 0,
-      "latencyP95Ms": 1490,
+      "latencyP95Ms": 2205,
       "message": "All required checks are passing.",
       "checks": [
         {
@@ -1095,14 +1095,14 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:29.073Z",
-          "latencyMs": 1490,
+          "checkedAt": "2026-12-04T12:25:20.926Z",
+          "latencyMs": 2205,
           "evidence": {
             "orgId": "88b25bd0-9d92-401b-b9aa-0e86adcbd9df",
-            "projectId": "1853ed34-4afd-4fb1-84fe-d8e2897ed622",
-            "folderId": "ccd8ce80-9e45-4c1e-90ff-69f1bd4b129a",
-            "noteId": "b9045b93-fcf0-42d0-9d95-98e3b5049467",
-            "commentId": "fbcd456d-d8c3-4d84-871a-5ad9ab0a9b3e",
+            "projectId": "6c853c3e-596d-4448-acdd-814a3eddd4c5",
+            "folderId": "470b1a1b-109b-4862-8948-abc891a764fd",
+            "noteId": "9dce2958-af83-4912-81f5-88bd580fa749",
+            "commentId": "5ba32101-0287-4148-828f-a9db5115c167",
             "folderLinked": true,
             "titleUpdated": true,
             "transitionStatus": "draft",
@@ -1121,7 +1121,7 @@
       "description": "Process workflow lists, process creation, default ignition node creation, desktop release trigger/run lifecycle, and cleanup.",
       "publicSummary": "Process workflows can be listed, created, and triggered in the desktop release.",
       "status": "degraded",
-      "lastCheckedAt": "2026-12-04T01:04:30.495Z",
+      "lastCheckedAt": "2026-12-04T12:25:22.625Z",
       "checksPassed": 2,
       "checksTotal": 3,
       "checksFailed": 1,
@@ -1139,8 +1139,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:29.367Z",
-          "latencyMs": 294,
+          "checkedAt": "2026-12-04T12:25:21.297Z",
+          "latencyMs": 371,
           "evidence": {
             "processes": 0,
             "folders": 0
@@ -1156,11 +1156,11 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:30.495Z",
-          "latencyMs": 1129,
+          "checkedAt": "2026-12-04T12:25:22.625Z",
+          "latencyMs": 1328,
           "evidence": {
-            "projectId": "72f1ed45-9454-41ca-8007-078129c9df05",
-            "processId": "ead56063-4543-4c39-8e1c-692c032bf6f3",
+            "projectId": "ef2c9219-9c0e-4298-94e1-fee0cb334446",
+            "processId": "82a4a66e-3aa2-4fc4-bede-3d485069eb1b",
             "nodeCount": 1
           }
         },
@@ -1323,13 +1323,13 @@
       "description": "Marketplace agent catalog and harness bootstrap health.",
       "publicSummary": "Marketplace and bootstrap services are reachable.",
       "status": "degraded",
-      "lastCheckedAt": "2026-12-04T01:04:36.371Z",
+      "lastCheckedAt": "2026-12-04T12:25:28.739Z",
       "checksPassed": 2,
       "checksTotal": 2,
       "checksFailed": 0,
       "checksUnknown": 0,
-      "latencyP95Ms": 5584,
-      "message": "Latency 5584ms exceeded warning threshold",
+      "latencyP95Ms": 5784,
+      "message": "Latency 5784ms exceeded warning threshold",
       "checks": [
         {
           "id": "marketplace-agents",
@@ -1340,9 +1340,9 @@
           "required": true,
           "status": "pass",
           "featureStatus": "degraded",
-          "message": "Latency 5584ms exceeded warning threshold",
-          "checkedAt": "2026-12-04T01:04:36.080Z",
-          "latencyMs": 5584,
+          "message": "Latency 5784ms exceeded warning threshold",
+          "checkedAt": "2026-12-04T12:25:28.409Z",
+          "latencyMs": 5784,
           "evidence": {
             "count": 24
           }
@@ -1357,12 +1357,12 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:36.371Z",
-          "latencyMs": 291,
+          "checkedAt": "2026-12-04T12:25:28.739Z",
+          "latencyMs": 330,
           "evidence": {
             "reachable": true,
             "url": "https://aura-harness-latest.onrender.com",
-            "latencyMs": 116,
+            "latencyMs": 64,
             "status": 200
           }
         }
@@ -1376,12 +1376,12 @@
       "description": "Org integrations, tool action catalog, subscription status, and credits balance.",
       "publicSummary": "Integrations and billing surfaces are responding.",
       "status": "operational",
-      "lastCheckedAt": "2026-12-04T01:04:23.170Z",
+      "lastCheckedAt": "2026-12-04T12:25:12.755Z",
       "checksPassed": 6,
       "checksTotal": 6,
       "checksFailed": 0,
       "checksUnknown": 0,
-      "latencyP95Ms": 419,
+      "latencyP95Ms": 515,
       "message": "All required checks are passing.",
       "checks": [
         {
@@ -1394,8 +1394,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:21.876Z",
-          "latencyMs": 419,
+          "checkedAt": "2026-12-04T12:25:10.867Z",
+          "latencyMs": 409,
           "evidence": {
             "orgId": "88b25bd0-9d92-401b-b9aa-0e86adcbd9df",
             "count": 0
@@ -1411,8 +1411,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:22.193Z",
-          "latencyMs": 317,
+          "checkedAt": "2026-12-04T12:25:11.229Z",
+          "latencyMs": 362,
           "evidence": {
             "orgId": "88b25bd0-9d92-401b-b9aa-0e86adcbd9df",
             "count": 6
@@ -1428,8 +1428,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:22.492Z",
-          "latencyMs": 299,
+          "checkedAt": "2026-12-04T12:25:11.655Z",
+          "latencyMs": 426,
           "evidence": {
             "orgId": "88b25bd0-9d92-401b-b9aa-0e86adcbd9df",
             "toolCount": 6,
@@ -1454,8 +1454,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:22.612Z",
-          "latencyMs": 120,
+          "checkedAt": "2026-12-04T12:25:11.827Z",
+          "latencyMs": 171,
           "evidence": {
             "keys": [
               "plan",
@@ -1477,8 +1477,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:22.848Z",
-          "latencyMs": 236,
+          "checkedAt": "2026-12-04T12:25:12.240Z",
+          "latencyMs": 413,
           "evidence": {
             "orgId": "88b25bd0-9d92-401b-b9aa-0e86adcbd9df",
             "keys": [
@@ -1498,8 +1498,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:23.170Z",
-          "latencyMs": 322,
+          "checkedAt": "2026-12-04T12:25:12.755Z",
+          "latencyMs": 515,
           "evidence": {
             "orgId": "88b25bd0-9d92-401b-b9aa-0e86adcbd9df",
             "accountKeys": [
@@ -1528,12 +1528,12 @@
       "description": "Feedback board, bug report list, feed, leaderboard, and platform stats.",
       "publicSummary": "Community and feedback data surfaces are responding.",
       "status": "operational",
-      "lastCheckedAt": "2026-12-04T01:04:37.261Z",
+      "lastCheckedAt": "2026-12-04T12:25:30.176Z",
       "checksPassed": 5,
       "checksTotal": 5,
       "checksFailed": 0,
       "checksUnknown": 0,
-      "latencyP95Ms": 239,
+      "latencyP95Ms": 397,
       "message": "All required checks are passing.",
       "checks": [
         {
@@ -1546,8 +1546,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:36.761Z",
-          "latencyMs": 239,
+          "checkedAt": "2026-12-04T12:25:29.297Z",
+          "latencyMs": 347,
           "evidence": {
             "count": 50
           }
@@ -1562,8 +1562,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:36.832Z",
-          "latencyMs": 71,
+          "checkedAt": "2026-12-04T12:25:29.404Z",
+          "latencyMs": 107,
           "evidence": {
             "count": 0
           }
@@ -1578,7 +1578,7 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:37.046Z",
+          "checkedAt": "2026-12-04T12:25:29.618Z",
           "latencyMs": 214,
           "evidence": {
             "count": 50
@@ -1594,8 +1594,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:37.182Z",
-          "latencyMs": 136,
+          "checkedAt": "2026-12-04T12:25:30.015Z",
+          "latencyMs": 397,
           "evidence": {
             "count": 50
           }
@@ -1610,8 +1610,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:37.261Z",
-          "latencyMs": 79,
+          "checkedAt": "2026-12-04T12:25:30.176Z",
+          "latencyMs": 161,
           "evidence": {
             "present": true,
             "keys": [
@@ -1708,12 +1708,12 @@
       "description": "Stream reattachment registry and debug run index.",
       "publicSummary": "Stream and debug inspection endpoints are reachable.",
       "status": "operational",
-      "lastCheckedAt": "2026-12-04T01:04:36.522Z",
+      "lastCheckedAt": "2026-12-04T12:25:28.950Z",
       "checksPassed": 2,
       "checksTotal": 2,
       "checksFailed": 0,
       "checksUnknown": 0,
-      "latencyP95Ms": 101,
+      "latencyP95Ms": 107,
       "message": "All required checks are passing.",
       "checks": [
         {
@@ -1726,8 +1726,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:36.421Z",
-          "latencyMs": 50,
+          "checkedAt": "2026-12-04T12:25:28.846Z",
+          "latencyMs": 107,
           "evidence": {
             "count": 0
           }
@@ -1742,8 +1742,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:36.522Z",
-          "latencyMs": 101,
+          "checkedAt": "2026-12-04T12:25:28.950Z",
+          "latencyMs": 104,
           "evidence": {
             "keys": [
               "projects"
@@ -1760,7 +1760,7 @@
       "description": "Existing Playwright and benchmark eval summaries produced by AURA's eval lanes.",
       "publicSummary": "AURA eval artifacts are being produced and retained.",
       "status": "operational",
-      "lastCheckedAt": "2026-12-04T01:04:42.516Z",
+      "lastCheckedAt": "2026-12-04T12:25:36.077Z",
       "checksPassed": 2,
       "checksTotal": 2,
       "checksFailed": 0,
@@ -1778,7 +1778,7 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "3/4 eval summary artifacts found",
-          "checkedAt": "2026-12-04T01:04:42.516Z",
+          "checkedAt": "2026-12-04T12:25:36.076Z",
           "latencyMs": 1,
           "evidence": {
             "files": [
@@ -1789,19 +1789,19 @@
               {
                 "file": "infra/evals/reports/baselines/smoke-summary.json",
                 "exists": true,
-                "mtime": "2026-12-04T01:04:14.059Z",
+                "mtime": "2026-12-04T12:25:02.788Z",
                 "size": 2796
               },
               {
                 "file": "infra/evals/reports/baselines/chat-core-summary.json",
                 "exists": true,
-                "mtime": "2026-12-04T01:04:14.059Z",
+                "mtime": "2026-12-04T12:25:02.787Z",
                 "size": 11513
               },
               {
                 "file": "infra/evals/reports/baselines/workflow-summary.json",
                 "exists": true,
-                "mtime": "2026-12-04T01:04:14.059Z",
+                "mtime": "2026-12-04T12:25:02.788Z",
                 "size": 2219
               }
             ],
@@ -1819,8 +1819,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:42.516Z",
-          "latencyMs": 0,
+          "checkedAt": "2026-12-04T12:25:36.077Z",
+          "latencyMs": 1,
           "evidence": {
             "registryPresent": true,
             "eventCount": 53,
@@ -1844,12 +1844,12 @@
       "description": "Public AURA pages, observability snapshot JSON, and marketing routes.",
       "publicSummary": "AURA's public web surfaces are reachable.",
       "status": "operational",
-      "lastCheckedAt": "2026-12-04T01:04:42.515Z",
+      "lastCheckedAt": "2026-12-04T12:25:36.075Z",
       "checksPassed": 3,
       "checksTotal": 4,
       "checksFailed": 1,
       "checksUnknown": 0,
-      "latencyP95Ms": 517,
+      "latencyP95Ms": 1120,
       "message": "All required checks are passing.",
       "checks": [
         {
@@ -1861,18 +1861,18 @@
           "required": false,
           "status": "fail",
           "featureStatus": "operational",
-          "message": "Published observability snapshot is missing live workflow data or is stale; Expected evidence assertion failed: snapshotAgeMinutes expected <= 300 but got 752",
-          "checkedAt": "2026-12-04T01:04:41.852Z",
-          "latencyMs": 155,
+          "message": "Published observability snapshot is missing live workflow data or is stale; Expected evidence assertion failed: snapshotAgeMinutes expected <= 300 but got 681",
+          "checkedAt": "2026-12-04T12:25:34.763Z",
+          "latencyMs": 296,
           "evidence": {
             "schemaVersion": 1,
-            "overall": "degraded",
+            "overall": "major_outage",
             "generatedAtPresent": true,
             "source": "github-actions",
             "featureCount": 19,
             "totalsFeatures": 19,
-            "unknownFeatureCount": 17,
-            "snapshotAgeMinutes": 752,
+            "unknownFeatureCount": 0,
+            "snapshotAgeMinutes": 681,
             "hasLiveSource": true,
             "hasNonUnknownFeatureData": true,
             "snapshotUrl": "https://cypher-asi.github.io/aura-os/observability/status.json",
@@ -1881,7 +1881,7 @@
           "investigation": {
             "schemaVersion": 1,
             "kind": "llm-investigation",
-            "id": "public-website:production-api:published-observability-snapshot:f682194ac8b5",
+            "id": "public-website:production-api:published-observability-snapshot:526d858ded47",
             "featureId": "public-website",
             "featureLabel": "Public Website",
             "checkId": "published-observability-snapshot",
@@ -1890,7 +1890,7 @@
             "status": "failed",
             "checkStatus": "fail",
             "featureStatus": "operational",
-            "generatedAt": "2026-12-04T01:04:42.652Z",
+            "generatedAt": "2026-12-04T12:25:36.246Z",
             "environment": "production",
             "source": "github-actions",
             "provider": "anthropic",
@@ -1909,24 +1909,24 @@
             "whatWouldDisproveThis": [],
             "followUpEvals": [],
             "evidenceDigest": {
-              "message": "Published observability snapshot is missing live workflow data or is stale; Expected evidence assertion failed: snapshotAgeMinutes expected <= 300 but got 752",
-              "latencyMs": 155,
+              "message": "Published observability snapshot is missing live workflow data or is stale; Expected evidence assertion failed: snapshotAgeMinutes expected <= 300 but got 681",
+              "latencyMs": 296,
               "evidence": {
                 "schemaVersion": 1,
-                "overall": "degraded",
+                "overall": "major_outage",
                 "generatedAtPresent": true,
                 "source": "github-actions",
                 "featureCount": 19,
                 "totalsFeatures": 19,
-                "unknownFeatureCount": 17,
-                "snapshotAgeMinutes": 752,
+                "unknownFeatureCount": 0,
+                "snapshotAgeMinutes": 681,
                 "hasLiveSource": true,
                 "hasNonUnknownFeatureData": true,
                 "snapshotUrl": "https://cypher-asi.github.io/aura-os/observability/status.json",
                 "maxAgeMinutes": 300
               }
             },
-            "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chfnb1knd9ci7vcjL9nPo\"}"
+            "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChggWXNSBAGkG3MgccbnJ\"}"
           }
         },
         {
@@ -1939,8 +1939,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:41.697Z",
-          "latencyMs": 176,
+          "checkedAt": "2026-12-04T12:25:34.467Z",
+          "latencyMs": 254,
           "evidence": {
             "status": 200,
             "hasAppShell": true,
@@ -1957,8 +1957,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:41.998Z",
-          "latencyMs": 146,
+          "checkedAt": "2026-12-04T12:25:34.955Z",
+          "latencyMs": 192,
           "evidence": {
             "status": 200,
             "hasAppShell": true,
@@ -1975,8 +1975,8 @@
           "status": "pass",
           "featureStatus": "operational",
           "message": "Check passed",
-          "checkedAt": "2026-12-04T01:04:42.515Z",
-          "latencyMs": 517,
+          "checkedAt": "2026-12-04T12:25:36.075Z",
+          "latencyMs": 1120,
           "evidence": {
             "allRoutesOk": true,
             "routeCount": 8,
@@ -2033,7 +2033,7 @@
     {
       "schemaVersion": 1,
       "kind": "llm-investigation",
-      "id": "remote-agents:production-api:remote-agent-create:53410ffa049b",
+      "id": "remote-agents:production-api:remote-agent-create:c394c4863332",
       "featureId": "remote-agents",
       "featureLabel": "Remote Agents",
       "checkId": "remote-agent-create",
@@ -2042,7 +2042,7 @@
       "status": "failed",
       "checkStatus": "fail",
       "featureStatus": "partial_outage",
-      "generatedAt": "2026-12-04T01:04:42.652Z",
+      "generatedAt": "2026-12-04T12:25:36.246Z",
       "environment": "production",
       "source": "github-actions",
       "provider": "anthropic",
@@ -2062,15 +2062,15 @@
       "followUpEvals": [],
       "evidenceDigest": {
         "message": "POST /api/agents failed with 502: {\"error\":\"swarm gateway unreachable during agent provisioning: error sending request for url (http://[REDACTED].elb.us-east-2.amazonaws.com/v1/agents)\",\"code\":\"bad_gateway\",\"details\":null}",
-        "latencyMs": 1135,
+        "latencyMs": 853,
         "evidence": {}
       },
-      "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chfnax2JS9WmarYRugBvV\"}"
+      "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChggWSpqE3pPH2yRMAZLx\"}"
     },
     {
       "schemaVersion": 1,
       "kind": "llm-investigation",
-      "id": "remote-agents:production-api:remote-agent-state:5b7b5135c2d4",
+      "id": "remote-agents:production-api:remote-agent-state:11bb293a1db1",
       "featureId": "remote-agents",
       "featureLabel": "Remote Agents",
       "checkId": "remote-agent-state",
@@ -2079,7 +2079,7 @@
       "status": "failed",
       "checkStatus": "fail",
       "featureStatus": "partial_outage",
-      "generatedAt": "2026-12-04T01:04:42.652Z",
+      "generatedAt": "2026-12-04T12:25:36.246Z",
       "environment": "production",
       "source": "github-actions",
       "provider": "anthropic",
@@ -2099,15 +2099,15 @@
       "followUpEvals": [],
       "evidenceDigest": {
         "message": "POST /api/agents failed with 502: {\"error\":\"swarm gateway unreachable during agent provisioning: error sending request for url (http://[REDACTED].elb.us-east-2.amazonaws.com/v1/agents)\",\"code\":\"bad_gateway\",\"details\":null}",
-        "latencyMs": 1162,
+        "latencyMs": 618,
         "evidence": {}
       },
-      "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chfnay1LT9udNvSvinWEe\"}"
+      "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChggWTuKa4f7sFyHY6WAn\"}"
     },
     {
       "schemaVersion": 1,
       "kind": "llm-investigation",
-      "id": "public-experience:production-api:public-chat-stream:d2f461a22167",
+      "id": "public-experience:production-api:public-chat-stream:fb44cb659473",
       "featureId": "public-experience",
       "featureLabel": "Public Chat and APIs",
       "checkId": "public-chat-stream",
@@ -2116,7 +2116,7 @@
       "status": "failed",
       "checkStatus": "fail",
       "featureStatus": "degraded",
-      "generatedAt": "2026-12-04T01:04:42.652Z",
+      "generatedAt": "2026-12-04T12:25:36.246Z",
       "environment": "production",
       "source": "github-actions",
       "provider": "anthropic",
@@ -2136,15 +2136,15 @@
       "followUpEvals": [],
       "evidenceDigest": {
         "message": "POST /api/public/chat/stream failed with 502: {\"error\":\"public demo agent failed to start a session\",\"code\":\"bad_gateway\",\"details\":null}",
-        "latencyMs": 350,
+        "latencyMs": 526,
         "evidence": {}
       },
-      "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chfnazpz6YddJfhcTbi47\"}"
+      "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChggWWKg3PDD4MML2aWdh\"}"
     },
     {
       "schemaVersion": 1,
       "kind": "llm-investigation",
-      "id": "remote-agents:production-api:remote-agent-runtime:f0db985a269c",
+      "id": "remote-agents:production-api:remote-agent-runtime:090e2766119d",
       "featureId": "remote-agents",
       "featureLabel": "Remote Agents",
       "checkId": "remote-agent-runtime",
@@ -2153,7 +2153,7 @@
       "status": "failed",
       "checkStatus": "fail",
       "featureStatus": "degraded",
-      "generatedAt": "2026-12-04T01:04:42.652Z",
+      "generatedAt": "2026-12-04T12:25:36.246Z",
       "environment": "production",
       "source": "github-actions",
       "provider": "anthropic",
@@ -2173,15 +2173,15 @@
       "followUpEvals": [],
       "evidenceDigest": {
         "message": "POST /api/agents failed with 502: {\"error\":\"swarm gateway unreachable during agent provisioning: error sending request for url (http://[REDACTED].elb.us-east-2.amazonaws.com/v1/agents)\",\"code\":\"bad_gateway\",\"details\":null}",
-        "latencyMs": 1019,
+        "latencyMs": 920,
         "evidence": {}
       },
-      "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChfnaywPtg6nDfWd4dL7v\"}"
+      "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChggWVNsMMhypxGYZsikZ\"}"
     },
     {
       "schemaVersion": 1,
       "kind": "llm-investigation",
-      "id": "public-website:production-api:published-observability-snapshot:f682194ac8b5",
+      "id": "public-website:production-api:published-observability-snapshot:526d858ded47",
       "featureId": "public-website",
       "featureLabel": "Public Website",
       "checkId": "published-observability-snapshot",
@@ -2190,7 +2190,7 @@
       "status": "failed",
       "checkStatus": "fail",
       "featureStatus": "operational",
-      "generatedAt": "2026-12-04T01:04:42.652Z",
+      "generatedAt": "2026-12-04T12:25:36.246Z",
       "environment": "production",
       "source": "github-actions",
       "provider": "anthropic",
@@ -2209,24 +2209,24 @@
       "whatWouldDisproveThis": [],
       "followUpEvals": [],
       "evidenceDigest": {
-        "message": "Published observability snapshot is missing live workflow data or is stale; Expected evidence assertion failed: snapshotAgeMinutes expected <= 300 but got 752",
-        "latencyMs": 155,
+        "message": "Published observability snapshot is missing live workflow data or is stale; Expected evidence assertion failed: snapshotAgeMinutes expected <= 300 but got 681",
+        "latencyMs": 296,
         "evidence": {
           "schemaVersion": 1,
-          "overall": "degraded",
+          "overall": "major_outage",
           "generatedAtPresent": true,
           "source": "github-actions",
           "featureCount": 19,
           "totalsFeatures": 19,
-          "unknownFeatureCount": 17,
-          "snapshotAgeMinutes": 752,
+          "unknownFeatureCount": 0,
+          "snapshotAgeMinutes": 681,
           "hasLiveSource": true,
           "hasNonUnknownFeatureData": true,
           "snapshotUrl": "https://cypher-asi.github.io/aura-os/observability/status.json",
           "maxAgeMinutes": 300
         }
       },
-      "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chfnb1knd9ci7vcjL9nPo\"}"
+      "error": "Anthropic investigator request failed with 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChggWXNSBAGkG3MgccbnJ\"}"
     }
   ]
 }
