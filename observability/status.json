@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "AURA Observability",
   "description": "Feature health backed by AURA-owned live eval probes.",
-  "generatedAt": "2026-12-06T12:22:35.609Z",
+  "generatedAt": "2026-12-07T00:40:15.122Z",
   "environment": "production",
   "source": "github-actions",
   "overall": "major_outage",
@@ -44,7 +44,7 @@
       "checksFailed": 0,
       "checksUnknown": 3,
       "latencyP95Ms": 105,
-      "message": "Last result is 703m old",
+      "message": "Last result is 738m old",
       "checks": [
         {
           "id": "api-health",
@@ -55,7 +55,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:46.875Z",
           "latencyMs": 84,
           "evidence": {
@@ -72,7 +72,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:46.980Z",
           "latencyMs": 105,
           "evidence": {
@@ -104,7 +104,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:47.485Z",
           "latencyMs": 98,
           "evidence": {
@@ -133,7 +133,7 @@
       "checksFailed": 0,
       "checksUnknown": 3,
       "latencyP95Ms": 407,
-      "message": "Last result is 703m old",
+      "message": "Last result is 738m old",
       "checks": [
         {
           "id": "auth-validate",
@@ -144,7 +144,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:47.386Z",
           "latencyMs": 407,
           "evidence": {
@@ -160,7 +160,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:47.640Z",
           "latencyMs": 155,
           "evidence": {
@@ -177,7 +177,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:47.782Z",
           "latencyMs": 141,
           "evidence": {
@@ -212,7 +212,7 @@
       "checksFailed": 1,
       "checksUnknown": 7,
       "latencyP95Ms": 841,
-      "message": "Last result is 703m old",
+      "message": "Last result is 738m old",
       "checks": [
         {
           "id": "public-setup",
@@ -223,7 +223,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:03.625Z",
           "latencyMs": 86,
           "evidence": {
@@ -241,7 +241,7 @@
           "required": false,
           "status": "fail",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:04.205Z",
           "latencyMs": 580,
           "evidence": {}
@@ -255,7 +255,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:04.426Z",
           "latencyMs": 221,
           "evidence": {
@@ -271,7 +271,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:04.554Z",
           "latencyMs": 128,
           "evidence": {
@@ -287,7 +287,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:05.395Z",
           "latencyMs": 841,
           "evidence": {
@@ -315,7 +315,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:05.485Z",
           "latencyMs": 90,
           "evidence": {
@@ -332,7 +332,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:05.568Z",
           "latencyMs": 83,
           "evidence": {
@@ -757,7 +757,7 @@
       "checksFailed": 3,
       "checksUnknown": 3,
       "latencyP95Ms": 797,
-      "message": "Last result is 703m old",
+      "message": "Last result is 738m old",
       "checks": [
         {
           "id": "remote-agent-create",
@@ -768,7 +768,7 @@
           "required": true,
           "status": "fail",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:02.583Z",
           "latencyMs": 797,
           "evidence": {}
@@ -782,7 +782,7 @@
           "required": true,
           "status": "fail",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:03.071Z",
           "latencyMs": 488,
           "evidence": {}
@@ -796,7 +796,7 @@
           "required": false,
           "status": "fail",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:03.539Z",
           "latencyMs": 468,
           "evidence": {}
@@ -817,7 +817,7 @@
       "checksFailed": 0,
       "checksUnknown": 4,
       "latencyP95Ms": 1533,
-      "message": "Last result is 703m old",
+      "message": "Last result is 738m old",
       "checks": [
         {
           "id": "project-crud",
@@ -828,7 +828,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:50.766Z",
           "latencyMs": 867,
           "evidence": {
@@ -847,7 +847,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:52.298Z",
           "latencyMs": 1533,
           "evidence": {
@@ -868,7 +868,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:53.120Z",
           "latencyMs": 821,
           "evidence": {
@@ -903,7 +903,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:53.856Z",
           "latencyMs": 736,
           "evidence": {
@@ -935,7 +935,7 @@
       "checksFailed": 0,
       "checksUnknown": 1,
       "latencyP95Ms": 1979,
-      "message": "Last result is 703m old",
+      "message": "Last result is 738m old",
       "checks": [
         {
           "id": "notes-crud",
@@ -946,7 +946,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:55.835Z",
           "latencyMs": 1979,
           "evidence": {
@@ -990,7 +990,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:56.092Z",
           "latencyMs": 257,
           "evidence": {
@@ -1007,7 +1007,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:57.226Z",
           "latencyMs": 1134,
           "evidence": {
@@ -1181,7 +1181,7 @@
       "checksFailed": 0,
       "checksUnknown": 2,
       "latencyP95Ms": 3332,
-      "message": "Last result is 703m old",
+      "message": "Last result is 738m old",
       "checks": [
         {
           "id": "marketplace-agents",
@@ -1192,7 +1192,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:00.558Z",
           "latencyMs": 3332,
           "evidence": {
@@ -1208,7 +1208,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:00.774Z",
           "latencyMs": 216,
           "evidence": {
@@ -1234,7 +1234,7 @@
       "checksFailed": 0,
       "checksUnknown": 6,
       "latencyP95Ms": 540,
-      "message": "Last result is 703m old",
+      "message": "Last result is 738m old",
       "checks": [
         {
           "id": "org-integrations-list",
@@ -1245,7 +1245,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:48.176Z",
           "latencyMs": 394,
           "evidence": {
@@ -1262,7 +1262,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:48.553Z",
           "latencyMs": 377,
           "evidence": {
@@ -1279,7 +1279,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:48.875Z",
           "latencyMs": 322,
           "evidence": {
@@ -1305,7 +1305,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:49.010Z",
           "latencyMs": 135,
           "evidence": {
@@ -1328,7 +1328,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:49.359Z",
           "latencyMs": 349,
           "evidence": {
@@ -1349,7 +1349,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:22:49.899Z",
           "latencyMs": 540,
           "evidence": {
@@ -1386,7 +1386,7 @@
       "checksFailed": 0,
       "checksUnknown": 5,
       "latencyP95Ms": 241,
-      "message": "Last result is 703m old",
+      "message": "Last result is 738m old",
       "checks": [
         {
           "id": "feedback-list",
@@ -1397,7 +1397,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:01.203Z",
           "latencyMs": 241,
           "evidence": {
@@ -1413,7 +1413,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:01.296Z",
           "latencyMs": 93,
           "evidence": {
@@ -1429,7 +1429,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:01.488Z",
           "latencyMs": 192,
           "evidence": {
@@ -1445,7 +1445,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:01.649Z",
           "latencyMs": 161,
           "evidence": {
@@ -1461,7 +1461,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:01.786Z",
           "latencyMs": 137,
           "evidence": {
@@ -1566,7 +1566,7 @@
       "checksFailed": 0,
       "checksUnknown": 2,
       "latencyP95Ms": 98,
-      "message": "Last result is 703m old",
+      "message": "Last result is 738m old",
       "checks": [
         {
           "id": "active-streams",
@@ -1577,7 +1577,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:00.872Z",
           "latencyMs": 98,
           "evidence": {
@@ -1593,7 +1593,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:00.962Z",
           "latencyMs": 90,
           "evidence": {
@@ -1702,7 +1702,7 @@
       "checksFailed": 1,
       "checksUnknown": 4,
       "latencyP95Ms": 1421,
-      "message": "Last result is 703m old",
+      "message": "Last result is 738m old",
       "checks": [
         {
           "id": "published-observability-snapshot",
@@ -1713,7 +1713,7 @@
           "required": false,
           "status": "fail",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:05.823Z",
           "latencyMs": 61,
           "evidence": {
@@ -1740,7 +1740,7 @@
           "required": true,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:05.762Z",
           "latencyMs": 194,
           "evidence": {
@@ -1758,7 +1758,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:05.977Z",
           "latencyMs": 154,
           "evidence": {
@@ -1776,7 +1776,7 @@
           "required": false,
           "status": "pass",
           "featureStatus": "unknown",
-          "message": "Last result is 703m old",
+          "message": "Last result is 738m old",
           "checkedAt": "2026-12-05T12:23:07.398Z",
           "latencyMs": 1421,
           "evidence": {
